@@ -7,6 +7,7 @@
 We'll use the [basic textfield example](http://fieldmanager.org/docs/fields/textfield/):
 
 ```
+//http://fieldmanager.org/docs/fields/textfield/
 add_action( 'fm_post_post', function() {
     $fm = new Fieldmanager_TextField( array(
         'name' => 'demo-field',
