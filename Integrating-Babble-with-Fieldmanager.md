@@ -20,6 +20,7 @@ Since we'll want to make this field translatable, we have to register a new UI f
 Let's start with a working example:
 
 ```
+//Babble translation UI registration
 add_filter( 'bbl_translated_meta_fields', function( array $fields, WP_Post $post ) {
 
 	$fields[ 'demo-field' ] = new Babble_Meta_Field_Text(
@@ -31,6 +32,8 @@ add_filter( 'bbl_translated_meta_fields', function( array $fields, WP_Post $post
 
 	return $fields;
 }, 10, 2 );
+
+//Synchronisation exclusion
 add_filter( 'bbl_sync_meta_key', function(  $synchronize,  $meta_key ) {
 	if ( 'demo-field' === $meta_key ) {
 		$synchronize = false;
@@ -83,7 +86,7 @@ add_action( 'fm_post_post', function() {
 	$fm->add_meta_box( 'RichTextArea Demo', array( 'post' ) );
 } );
 
-//Babble translation
+//Babble translation UI registration
 add_filter( 'bbl_translated_meta_fields', function( array $fields, WP_Post $post ) {
 
         //Textarea translation UI
