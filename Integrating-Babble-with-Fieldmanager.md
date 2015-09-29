@@ -43,11 +43,11 @@ add_filter( 'bbl_sync_meta_key', function(  $synchronize,  $meta_key ) {
 }, 10, 2 );
 ```
 
-## bbl_translated_meta_fields Filter
+### bbl_translated_meta_fields Filter
 
 Babble provides `bbl_translated_meta_fields` filter for adding new meta fields. It provides the callback function with two parameters, an array of `$fields` and WP_Post object. Both are necessary in order to add a translation UI and hooking the logic working on behind the scenes for our `demo-field`.
 
-## Babble_Meta_Field_Text Class
+### Babble_Meta_Field_Text Class
 
 Babble comes with some ready-to-use meta field translation UI classes for the most common meta box fields:
 
@@ -64,9 +64,11 @@ When initialising a new Babble_Meta_Field object, you need to provide following 
 * string $meta_title - is used for displaying the label next to input elements
 * array $args (optional, defaults to an empty `array()`) - additional arguments you may need inside your own class
 
-## bbl_sync_meta_key Filter
+### bbl_sync_meta_key Filter
 
-All post metas are being synchronised across all translation on update. No matter whether the post meta get changed in the original post or in it's translation. This way Babble secures that all translations and original post are synchronised. You may want to exclude your meta which is supposed to be translated and thus not synchronised - else any attempt for translating the meta would result in overriding the value across all translations and original post in case you translated that.
+All post metas are being synchronised across all translation on update. No matter whether the post meta get changed in the original post or in it's translation. This way Babble secures that all translations and original post are synchronised.
+
+You may want to exclude your meta which is supposed to be translated and thus not synchronised - else any attempt for translating the meta would result in overriding the value across all translations and original post in case you translated that.
 
 ## More Examples
 
