@@ -59,10 +59,10 @@ All are subclasses of [abstract Babble_Meta_Field class](https://github.com/Auto
 
 When initialising a new Babble_Meta_Field object, you need to provide following parameters:
 
-* WP_Post $post
-* string $meta_key - is used for reading and saving the meta value
-* string $meta_title - is used for displaying the label next to input elements
-* array $args (optional, defaults to an empty `array()`) - additional arguments you may need inside your own class
+* `WP_Post $post`
+* `(string) $meta_key` - is used for reading and saving the meta value
+* `(string) $meta_title` - is used for displaying the label next to input elements
+* `(array) $args` (optional, defaults to an empty `array()`) - additional arguments you may need inside your own class
 
 ### bbl_sync_meta_key Filter
 
